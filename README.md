@@ -75,7 +75,3 @@ john_dict = {
 - Lead contributor at [SIM DSA](https://github.com/DACSIM/DSA-Curriculum), the advanced data science curriculum at SIM, was developed under my leadership to address the needs of students interested in deeper data science topics like deep learning, data engineering and generative AI. This curriculum provides hands-on projects and resources that allow students to master advanced concepts. I have also taught various topics within this curriculum, helping students engage with cutting-edge data science techniques and gain practical experience.
 
 <br>
-
-<p align="center"> Visitor count<br>
-    <img src="https://profile-counter.glitch.me/JohnYeow23/count.svg" />
-</p>
