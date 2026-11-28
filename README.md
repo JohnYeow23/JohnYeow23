@@ -1,8 +1,10 @@
 # Hello, I'm Jun Yeow 👋
 
 ### AI Engineer | LLMs, RAG & Agents | Data Science & Data Engineering
+<img align='right' src="https://images8.alphacoders.com/137/1378704.png">
 
 ## 👨‍💻 About Me
+<img align='right' src="https://gifsec.com/wp-content/uploads/2022/10/zenitsu-gif-2.gif" width="290" height="300">
 
 - 🎓 BSc (Hons) Data Science & Business Analytics, University of London. Second Upper Class Honours.
 - 🧠 AI Apprentice (LLM track) at **AI Singapore**. Deep-skilling in LLM engineering and production MLOps.
